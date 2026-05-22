@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecrae – Official Site</title>
+    <meta
+      name="description"
+      content="Welcome to the official Lecrae landing page with music, tour dates, and links."
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/buttons.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- Site header / nav -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">LECRAE</div>
+
+        <nav class="nav">
+          <a href="#featured-music">Music</a>
+          <a href="#tour">Tour</a>
+          <a href="#album">Album</a>
+          <!-- NEW: link to gallery section -->
+          <a href="#gallery">Gallery</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / intro section -->
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="hero-kicker">Welcome to the official site</p>
+            <h1>Lecrae</h1>
+            <p class="hero-subtitle">
+              New music, upcoming shows, and exclusive content in one place.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                href="https://lecrae.ffm.to/getwellsoon"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Stream “Get Well Soon”
+              </a>
+
+              <a href="#tour" class="btn btn-secondary">
+                Upcoming shows
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-player">
+            <!-- OPTION A: keep iframe player -->
+            <iframe
+              title="Media player"
+              id="embedPlayer"
+              src="assets/media/player.html"
+              sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation"
+              allow="autoplay *; encrypted-media *; clipboard-write"
+            ></iframe>
+
+            <!--
+            OPTION B: if you want a hero image instead of iframe, comment out the iframe above
+            and uncomment this image:
+
+            <img
+              src="assets/images/lecrae-portrait-1.webp"
+              alt="Lecrae portrait"
+              class="hero-image"
+            />
+            -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured music: Get Well Soon -->
+      <section id="featured-music" class="section section--music">
+        <div class="container section-inner section-inner--center">
+          <p class="section-kicker">Lecrae &amp; Miles Minnick</p>
+          <h2>Get Well Soon</h2>
+          <p class="section-subtitle">
+            Stream the single on your favorite platform.
+          </p>
+
+          <div class="section-player">
+            <iframe
+              title="Get Well Soon player"
+              src="assets/media/player.html"
+              sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation"
+              allow="autoplay *; encrypted-media *; clipboard-write"
+            ></iframe>
+          </div>
+
+          <div class="section-actions">
+            <a
+              href="https://lecrae.ffm.to/getwellsoon"
+              class="btn btn-tertiary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Stream now
+            </a>
+
+            <a
+              href="https://www.youtube.com/watch?v=jqALvfgdkXs"
+              class="btn btn-outline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Watch video
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Album pre-save / Reconstruction -->
+      <section id="album" class="section section--album">
+        <div class="container section-inner section-inner--center">
+          <p class="section-kicker">Pre-save the album</p>
+          <h2>Reconstruction</h2>
+          <p class="section-subtitle">
+            Get notified when the new project drops.
+          </p>
+
+          <a
+            href="https://lecrae.com/restored"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Pre-save
+          </a>
+        </div>
+      </section>
+
+      <!-- Tour section -->
+      <section id="tour" class="section section--tour">
+        <div class="container section-inner section-inner--center">
+          <p class="section-kicker">Tour</p>
+          <h2>Upcoming shows</h2>
+
+          <p class="section-subtitle">
+            See Lecrae live on the Reconstruction World Tour.
+          </p>
+
+          <a
+            href="https://lecrae.com/tour"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Reconstruction World Tour dates
+          </a>
+        </div>
+      </section>
+
+      <!-- NEW: Gallery section using your images in assets/images -->
+      <section id="gallery" class="section section--gallery">
+        <div class="container section-inner">
+          <p class="section-kicker">Gallery</p>
+          <h2>Visual moments</h2>
+
+          <div class="gallery-grid">
+            <img
+              src="assets/images/lecrae-portrait-1.webp"
+              alt="Lecrae portrait"
+            />
+            <img
+              src="assets/images/lecrae-studio-1.jpg"
+              alt="Lecrae in studio"
+            />
+            <img
+              src="assets/images/lecrae-stage-forbes.jpg"
+              alt="Lecrae performing on stage"
+            />
+            <img
+              src="assets/images/lecrae-black-white-1.jpg"
+              alt="Lecrae black and white photo"
+            />
+            <img
+              src="assets/images/lecrae-black-white-2.jpg"
+              alt="Lecrae black and white portrait"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Lecrae. All rights reserved.</p>
+
+        <div class="footer-links">
+          <a
+            href="https://twitter.com/lecrae"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Twitter
+          </a>
+          <a
+            href="https://instagram.com/lecrae"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
+          <a
+            href="https://www.youtube.com/c/LecraeOfficial/featured"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            YouTube
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

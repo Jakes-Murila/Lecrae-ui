@@ -1,0 +1,53 @@
+/* Global layout including header */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(5, 5, 9, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 0;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+}
+
+.nav a {
+  margin-left: 1.5rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.nav a:hover {
+  opacity: 1;
+}
+
+main {
+  padding-bottom: 3rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section-inner--center {
+  text-align: center;
+  align-items: center;
+}
